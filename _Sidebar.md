@@ -6,6 +6,7 @@
 - [🎨 04 - UI/UX Design](04-UI-UX-Design-System)
 - [🗺️ 05 - Task Roadmap](05-Task-Roadmap)
 - [🌿 06 - GitFlow & SemVer](06-GitFlow-and-Versioning)
+- [✨ 07 - Stitch UI Prompts](07-UI-UX-Stitch-Prompt-and-Prototypes)
 
 ---
 
