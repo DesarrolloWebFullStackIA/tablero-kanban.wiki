@@ -1,11 +1,11 @@
-﻿### 📚 Project Wiki
+### 📚 Project Wiki
 
-- [[Home|🏠 01 - Overview]]
-- [[02-Architecture-and-Design|🏗️ 02 - Architecture]]
-- [[03-Data-Model-and-API|📡 03 - Data Model & API]]
-- [[04-UI-UX-Design-System|🎨 04 - UI/UX Design]]
-- [[05-Task-Roadmap|🗺️ 05 - Task Roadmap]]
-- [[06-GitFlow-and-Versioning|🌿 06 - GitFlow & SemVer]]
+- [🏠 01 - Overview](Home)
+- [🏗️ 02 - Architecture](02-Architecture-and-Design)
+- [📡 03 - Data Model & API](03-Data-Model-and-API)
+- [🎨 04 - UI/UX Design](04-UI-UX-Design-System)
+- [🗺️ 05 - Task Roadmap](05-Task-Roadmap)
+- [🌿 06 - GitFlow & SemVer](06-GitFlow-and-Versioning)
 
 ---
 

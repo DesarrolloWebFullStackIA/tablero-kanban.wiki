@@ -1,4 +1,4 @@
-﻿# 🏠 Tablero Kanban - Documentation Wiki
+# 🏠 Tablero Kanban - Documentation Wiki
 
 [![Semantic Versioning](https://img.shields.io/badge/version-v10.0.1-blue.svg)](https://semver.org)
 [![Vitest Unit Tests](https://img.shields.io/badge/vitest-79%2F79%20passing-brightgreen.svg)](https://vitest.dev)
@@ -13,12 +13,12 @@ Welcome to the official technical documentation wiki for **Tablero Kanban**, a p
 
 | Section | Description |
 | :--- | :--- |
-| **[[Home|🏠 01 - Project Overview]]** | Executive summary, tech stack, academic rubric alignment, and bonus challenges. |
-| **[[02-Architecture-and-Design|🏗️ 02 - Architecture & Design]]** | Modular ES6 architecture, event-driven state store, native <dialog> lifecycle, and fluid responsive design. |
-| **[[03-Data-Model-and-API|📡 03 - Data Model & REST API]]** | Database entities (	asks, comments, users, checklist), json-server endpoints, and payload contracts. |
-| **[[04-UI-UX-Design-System|🎨 04 - UI/UX Design System]]** | CSS3 design tokens, light/dark theme engine, hashtag colors, Bottts Neutral avatars, and mobile snap scrolling. |
-| **[[05-Task-Roadmap|🗺️ 05 - Task Roadmap & Milestones]]** | Chronological development roadmap tracking Phases 1 through 11 and hotfixes. |
-| **[[06-GitFlow-and-Versioning|🌿 06 - GitFlow & Versioning Policy]]** | Branching strategy (main, dev, eat/*, hotfix/*), SemVer rules, and Conventional Commits cadence. |
+| **[🏠 01 - Project Overview](Home)** | Executive summary, tech stack, academic rubric alignment, and bonus challenges. |
+| **[🏗️ 02 - Architecture & Design](02-Architecture-and-Design)** | Modular ES6 architecture, event-driven state store, native <dialog> lifecycle, and fluid responsive design. |
+| **[📡 03 - Data Model & REST API](03-Data-Model-and-API)** | Database entities (	asks, comments, users, checklist), json-server endpoints, and payload contracts. |
+| **[🎨 04 - UI/UX Design System](04-UI-UX-Design-System)** | CSS3 design tokens, light/dark theme engine, hashtag colors, Bottts Neutral avatars, and mobile snap scrolling. |
+| **[🗺️ 05 - Task Roadmap & Milestones](05-Task-Roadmap)** | Chronological development roadmap tracking Phases 1 through 11 and hotfixes. |
+| **[🌿 06 - GitFlow & Versioning Policy](06-GitFlow-and-Versioning)** | Branching strategy (main, dev, eat/*, hotfix/*), SemVer rules, and Conventional Commits cadence. |
 
 ---
 
@@ -59,4 +59,5 @@ The **Tablero Kanban** project is an interactive, responsive project and task ma
 - **Checklist / Subtasks (+0.3 pt)**: Interactive checklist items inside task details.
 - **Dynamic Column Customization (+0.2 pt)**: Dynamic column creation and renaming.
 - **Unit Testing (+0.2 pt)**: Automated unit tests with Vitest for utility and validation functions.
+
 
