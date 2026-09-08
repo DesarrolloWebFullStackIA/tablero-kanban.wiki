@@ -1,1 +1,62 @@
-Welcome to the tablero-kanban wiki!
+﻿# 🏠 Tablero Kanban - Documentation Wiki
+
+[![Semantic Versioning](https://img.shields.io/badge/version-v10.0.1-blue.svg)](https://semver.org)
+[![Vitest Unit Tests](https://img.shields.io/badge/vitest-79%2F79%20passing-brightgreen.svg)](https://vitest.dev)
+[![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-success.svg)](https://desarrollowebfullstackia.github.io/tablero-kanban/)
+[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
+
+Welcome to the official technical documentation wiki for **Tablero Kanban**, a production-grade, highly accessible project management web application inspired by Trello and Kanban methodologies.
+
+---
+
+## 📑 Wiki Table of Contents
+
+| Section | Description |
+| :--- | :--- |
+| **[[Home|🏠 01 - Project Overview]]** | Executive summary, tech stack, academic rubric alignment, and bonus challenges. |
+| **[[02-Architecture-and-Design|🏗️ 02 - Architecture & Design]]** | Modular ES6 architecture, event-driven state store, native <dialog> lifecycle, and fluid responsive design. |
+| **[[03-Data-Model-and-API|📡 03 - Data Model & REST API]]** | Database entities (	asks, comments, users, checklist), json-server endpoints, and payload contracts. |
+| **[[04-UI-UX-Design-System|🎨 04 - UI/UX Design System]]** | CSS3 design tokens, light/dark theme engine, hashtag colors, Bottts Neutral avatars, and mobile snap scrolling. |
+| **[[05-Task-Roadmap|🗺️ 05 - Task Roadmap & Milestones]]** | Chronological development roadmap tracking Phases 1 through 11 and hotfixes. |
+| **[[06-GitFlow-and-Versioning|🌿 06 - GitFlow & Versioning Policy]]** | Branching strategy (main, dev, eat/*, hotfix/*), SemVer rules, and Conventional Commits cadence. |
+
+---
+
+# 01 - Project Overview: Tablero Kanban (P1 CRC)
+
+## Executive Summary
+The **Tablero Kanban** project is an interactive, responsive project and task management web application designed for agile software development teams, inspired by Trello and Kanban methodologies. The system provides real-time task visualization across workflow stages, drag-and-drop task movements, creation, inline editing, task details with comments, and live status metrics.
+
+## Key Objectives
+- **Semantic HTML5 & Accessibility**: Build an accessible, clean document structure using semantic elements (`<main>`, `<section>`, `<article>`, `<dialog>`, `<nav>`, `<header>`).
+- **Responsive CSS3 Design System**: Create a modern visual interface utilizing CSS Custom Properties, Flexbox, and CSS Grid, fully adaptable from mobile viewports (375px) to desktop displays (1280px+), including dark and light theme support.
+- **Dynamic Vanilla JavaScript (ES6+)**: Deliver robust state management and DOM manipulation using clean native ES Modules without heavy frontend frameworks.
+- **RESTful API Interaction (`json-server`)**: Perform full CRUD operations (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) with asynchronous `fetch` and `async/await` communicating with a simulated local REST backend.
+- **Interactive Drag & Drop**: Enable intuitive card movements across columns utilizing `SortableJS` with optimistic UI updates and server synchronization.
+
+## Technology Stack
+| Layer | Technology | Purpose |
+| :--- | :--- | :--- |
+| **Markup** | HTML5 | Accessible, semantic web structure |
+| **Styling** | CSS3 (Vanilla) | Design tokens, responsive grid/flexbox, transitions, themes |
+| **Logic** | JavaScript (ES6+ Modules) | Application state, DOM rendering, async HTTP operations |
+| **Drag & Drop** | SortableJS (v1.15.7) | Cross-column card reordering and status transition |
+| **Mock API** | json-server (v1.0.0-beta) | RESTful persistence for tasks and comments |
+| **Testing** | Vitest | Unit testing for business logic, validators, and filters |
+| **Documentation** | Obsidian Vault / Markdown | Technical architecture and project tracking in English |
+| **VCS & PM** | Git & GitHub Projects | Version control, Conventional Commits, issue tracking |
+
+## Academic Competencies & Rubric Alignment (100 Pts Total)
+1. **User Interface Design (20 pts)**: High-fidelity components, consistent Gestalt principles, atomic layout structure, and clear visual hierarchy.
+2. **Static Layout & Responsive Web Design (30 pts)**: Mobile-first responsive layout, accessible contrast ratios, semantic landmarks, and fluid animations.
+3. **Dynamic Interaction & REST CRUD (25 pts)**: Complete asynchronous CRUD lifecycle against `json-server`, error handling, and modular code separation.
+4. **Deliverables & Production (10 pts)**: Professional GitHub repository, comprehensive `README.md`, reproduction steps, and structured git history.
+5. **Oral Presentation (15 pts)**: 10-minute team presentation detailing design decisions, state architecture, and CRUD workflow.
+
+## Bonus Challenges Roadmap (+1.5 Pts Extra)
+- **User Management & Assignment (+0.5 pt)**: User entity with avatars and task assignee selection.
+- **Advanced Tags & Priority Filters (+0.3 pt)**: Color-coded priority badges and compound filters.
+- **Checklist / Subtasks (+0.3 pt)**: Interactive checklist items inside task details.
+- **Dynamic Column Customization (+0.2 pt)**: Dynamic column creation and renaming.
+- **Unit Testing (+0.2 pt)**: Automated unit tests with Vitest for utility and validation functions.
+
