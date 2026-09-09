@@ -1,6 +1,6 @@
 # 🏠 Tablero Kanban - Documentation Wiki
 
-[![Semantic Versioning](https://img.shields.io/badge/version-v10.1.0-blue.svg)](https://semver.org)
+[![Semantic Versioning](https://img.shields.io/badge/version-v10.2.0-blue.svg)](https://semver.org)
 [![Vitest Unit Tests](https://img.shields.io/badge/vitest-79%2F79%20passing-brightgreen.svg)](https://vitest.dev)
 [![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-success.svg)](https://desarrollowebfullstackia.github.io/tablero-kanban/)
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
@@ -19,7 +19,6 @@ Welcome to the official technical documentation wiki for **Tablero Kanban**, a p
 | **[🎨 04 - UI/UX Design System](04-UI-UX-Design-System)** | CSS3 design tokens, light/dark theme engine, hashtag colors, Bottts Neutral avatars, and mobile snap scrolling. |
 | **[🗺️ 05 - Task Roadmap & Milestones](05-Task-Roadmap)** | Chronological development roadmap tracking Phases 1 through 11 and hotfixes. |
 | **[🌿 06 - GitFlow & Versioning Policy](06-GitFlow-and-Versioning)** | Branching strategy (main, dev, feat/*, hotfix/*), SemVer rules, and Conventional Commits cadence. |
-| **[✨ 07 - Stitch UI Prompts](07-UI-UX-Stitch-Prompt-and-Prototypes)** | AI UI generation prompts for Stitch & Figma AI, Atomic Design specs, and Gestalt compliance. |
 
 ---
 
